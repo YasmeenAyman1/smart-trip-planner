@@ -1,0 +1,12 @@
+# docs/ – submission artifacts
+
+The code is finished, but these files must come from **your own runs** (they are evidence of testing). Put them here:
+
+| File to add                           | How to produce it                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `axe-report.png` (or `.json`/`.pdf`)  | Run `npm run dev`, open the app, install the _axe DevTools_ extension (or use Lighthouse → Accessibility). Scan the board, then open an activity (modal) and the delete confirmation and scan again. Save a report showing **0 critical and 0 serious** issues. Check the colour-contrast results in both light and dark theme. |
+| `profiler-500-cards.png` (or `.json`) | Seed the 500+ dataset, open React DevTools → Profiler, record while you (1) type in the search box and (2) edit one card, then export the profile (or take a Chrome Performance panel screenshot).                                                                                                                              |
+| `performance-analysis.md`             | Write 150–250 words from your **real** numbers. Starter in `performance-analysis.template.md`.                                                                                                                                                                                                                                  |
+| `build-output.png`                    | Screenshot of the terminal after `npm run build` showing the separate chunks (`ActivityDetailModal`, `ConflictModal`, `browser`, `index`).                                                                                                                                                                                      |
+
+Do not submit placeholder or invented numbers: you will be asked about them in the defense.
